@@ -1,0 +1,181 @@
+* {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Arial', sans-serif;
+        }
+        
+        body {
+            background-color: #f8f8f8;
+            color: #333;
+            line-height: 1.6;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        
+        header {
+            background-color: #c8102e; /* Liverpool kırmızısı */
+            color: white;
+            padding: 20px 0;
+            text-align: center;
+        }
+        
+        .logo {
+            width: 120px;
+            margin-bottom: 10px;
+        }
+        
+        h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+        }
+        
+        .motto {
+            font-style: italic;
+            font-size: 1.2rem;
+            margin-bottom: 10px;
+        }
+        
+        nav {
+            background-color: #1d1d1d;
+            padding: 10px 0;
+        }
+        
+        nav ul {
+            display: flex;
+            justify-content: center;
+            list-style: none;
+        }
+        
+        nav ul li {
+            margin: 0 15px;
+        }
+        
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            transition: color 0.3s;
+        }
+        
+        nav ul li a:hover {
+            color: #c8102e;
+        }
+        
+        .intro {
+            background-color: white;
+            padding: 30px;
+            margin: 20px 0;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        
+        .era {
+            background-color: white;
+            padding: 30px;
+            margin: 20px 0;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+            transition: transform 0.3s;
+        }
+        
+        .era:hover {
+            transform: translateY(-5px);
+        }
+        
+        .era h2 {
+            color: #c8102e;
+            border-bottom: 2px solid #c8102e;
+            padding-bottom: 10px;
+            margin-bottom: 20px;
+        }
+        
+        .events {
+            margin-left: 20px;
+        }
+
+        .event {
+            margin-bottom: 15px;
+        }
+        
+        .year {
+            font-weight: bold;
+            color: #c8102e;
+        }
+        
+        .achievements {
+            background-color: #1d1d1d;
+            color: white;
+            padding: 30px;
+            margin: 20px 0;
+            border-radius: 8px;
+        }
+        
+        .achievements h2 {
+            text-align: center;
+            margin-bottom: 30px;
+            color: white;
+        }
+        
+        .trophies {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-around;
+        }
+        
+        .trophy {
+            text-align: center;
+            margin: 15px;
+            flex: 1 1 200px;
+            max-width: 200px;
+        }
+        
+        .trophy-icon {
+            font-size: 3rem;
+            color: gold;
+            margin-bottom: 10px;
+        }
+        
+        .trophy-count {
+            font-size: 2rem;
+            font-weight: bold;
+            color: white;
+        }
+        
+        .trophy-name {
+            font-size: 1rem;
+        }
+        
+        footer {
+            background-color: #1d1d1d;
+            color: white;
+            text-align: center;
+            padding: 20px 0;
+            margin-top: 40px;
+        }
+        
+        .visible {
+            opacity: 1;
+            transform: translateX(0);
+        }
+        
+        /* Mobil uyumluluk */
+        @media (max-width: 768px) {
+            nav ul {
+                flex-direction: column;
+                align-items: center;
+            }
+            
+            nav ul li {
+                margin: 10px 0;
+            }
+            
+            .trophies {
+                flex-direction: column;
+                align-items: center;
+            }
+        }
